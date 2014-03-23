@@ -39,7 +39,7 @@ The code above will produce this HTML element:
 Button Position
 ---------------
 
-Move your custom button position with another buttons by defining the `position`:
+Arrange your custom button position to another buttons by defining its `position`:
 
 ``` .javascript
 'strikethrough': {
