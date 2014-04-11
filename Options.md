@@ -15,6 +15,7 @@ var myEditor = new MTE(elem, {
 | `prompt` | Some options to determine labels and default value in modal. | `prompt: { linkTitle: 'link text' }` |
 | `placeholder` | Some options to determine placeholder in text results. | `placeholder: { listOL: 'Ordered list.' }` |
 | `keydown` | Custom function that will be executed on every `keydown` event in textarea. | |
+| `click` | Custom function that will be executed on every `click` at toolbar buttons. | |
 | `ready` | Custom function that will be executed on plugin first initiation. | |
 
 ``` .javascript
@@ -47,6 +48,7 @@ var myEditor = new MTE(elem, {
         listOL: 'List Item'
     },
     keydown: function() {},
+    click: function() {},
     ready: function() {}
 });
 ```
