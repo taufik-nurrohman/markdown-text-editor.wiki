@@ -1,27 +1,28 @@
 Creating a Toolbar Button
 -------------------------
 
-All buttons are placed inside the `toolbars` object:
+Custom buttons can be created through the `foo.button()` method:
 
 ``` .javascript
-var myEditor = new MTE(elem, {
-    toolbars: {
-        // Custom buttons goes here...
+var myEditor = new MTE(elem, { ... });
+
+myEditor.button('test', {
+    title: 'Test Button',
+    click: function() {
+        alert('OK!');
     }
 });
 ```
 
-For example, you want to create a **Strike** button in the editor toolbar:
+For example, you want to add a **Strike** button in the editor toolbar:
 
 ``` .javascript
-toolbars: {
-    'strikethrough': {
-        title: 'Strike',
-        click: function() {
-            myEditor.editor.wrap('~~', '~~');
-        }
+myEditor.button('strikethrough', {
+    title: 'Strike',
+    click: function(e, editor) {
+        editor.grip.wrap('~~', '~~');
     }
-}
+});
 ```
 
 The code above will produce this HTML element:
@@ -32,9 +33,9 @@ The code above will produce this HTML element:
 </a>
 ```
 
-> **Note:** That `wrap()` method comes from the [library](https://github.com/tovic/simple-text-editor-library/wiki/Methods#wrap-selected-text-with-something "Simple Text Editor Library - Methods - Wrap Selected Text with Something"). You can use all functions that available in the library through `myEditor.editor.methodName()`
+> **Note:** That `wrap()` method comes from the [library](https://github.com/tovic/simple-text-editor-library/wiki/Methods#wrap-selected-text-with-something "Simple Text Editor Library – Methods – Wrap Selected Text with Something"). You can use all functions that available in the library through `myEditor.grip.methodName()`
 >
-> There is also a new method called `toggle()` that has been added. This method has an ability to make the `wrap()` method become toggle-able.
+> There is also a new method called `toggle()` that has been added. This method created to make the `wrap()` method become toggle-able.
 
 Button Position
 ---------------
@@ -42,11 +43,11 @@ Button Position
 Arrange your custom button position to another buttons by defining its `position`:
 
 ``` .javascript
-'strikethrough': {
-    position: 2,
-    title: 'Strike',
+myEditor.button('test', {
+    title: 'Test Button',
+    position: 4,
     click: function() {
-        myEditor.editor.toggle('~~', '~~');
+        alert('OK!');
     }
-}
+});
 ```
