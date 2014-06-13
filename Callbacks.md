@@ -4,8 +4,9 @@
 var myEditor = new MTE(elem, {
     ...
     ...
-    ready: function() {
+    ready: function(editor) {
         elem.style.display = "block";
+        // editor.alert('Loaded!');
     }
 });
 ```
