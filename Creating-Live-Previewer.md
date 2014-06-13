@@ -1,4 +1,6 @@
-**Recommended external plugin:** http://softwaremaniacs.org/playground/showdown-highlight &larr; It&rsquo;s supports table syntax! **:]**
+**Recommended external plugin:**
+ - http://softwaremaniacs.org/playground/showdown-highlight
+ - https://github.com/tanakahisateru/js-markdown-extra
 
 ``` .javascript
 (function() {
