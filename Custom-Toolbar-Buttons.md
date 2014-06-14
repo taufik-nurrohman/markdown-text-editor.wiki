@@ -1,7 +1,7 @@
 Creating a Toolbar Button
 -------------------------
 
-Custom buttons can be created through the `foo.button()` method:
+Custom buttons can be created through the `reference.button()` method:
 
 ``` .javascript
 var myEditor = new MTE(elem, { ... });
@@ -19,8 +19,8 @@ For example, you want to add a **Strike** button in the editor toolbar:
 ``` .javascript
 myEditor.button('strikethrough', {
     title: 'Strike',
-    click: function(e, editor) {
-        editor.grip.wrap('~~', '~~');
+    click: function(e, base) {
+        base.grip.wrap('~~', '~~');
     }
 });
 ```
