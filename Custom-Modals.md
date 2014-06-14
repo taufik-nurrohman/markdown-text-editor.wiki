@@ -3,8 +3,8 @@
 ``` .javascript
 myEditor.button('test', {
     title: 'Test Alert',
-    click: function(e, editor) {
-        editor.alert('Test Title', 'Test message.', function() {
+    click: function(e, base) {
+        base.alert('Test Title', 'Test message.', function() {
             alert('Test callback!');
         });
     }
@@ -16,8 +16,8 @@ myEditor.button('test', {
 ``` .javascript
 myEditor.button('test', {
     title: 'Test Confirm',
-    click: function(e, editor) {
-        editor.confirm('Test Title', 'Test message.', {
+    click: function(e, base) {
+        base.confirm('Test Title', 'Test message.', {
             OK: function() {
                 alert('Test OK!');
             },
@@ -32,11 +32,11 @@ myEditor.button('test', {
 ### Prompt
 
 ``` .javascript
-// editor.confirm(promptTitle, defaultValue, isRequired, callback);
+// base.prompt(promptTitle, defaultValue, isRequired, callback);
 myEditor.button('test', {
     title: 'Test Prompt',
-    click: function(e, editor) {
-        editor.confirm('Test Title', 'Test default value.', true, function(value) {
+    click: function(e, base) {
+        base.prompt('Test Title', 'Test default value.', true, function(value) {
             alert(value);
         });
     }
@@ -46,7 +46,7 @@ myEditor.button('test', {
 ### Close the Modal
 
 ``` .javascript
-// `true` = restore the selection after close.
+// `true` = restore the selection after closed.
 // `false` / `undefined` = do nothing.
-editor.close(true);
+base.close(true);
 ```
