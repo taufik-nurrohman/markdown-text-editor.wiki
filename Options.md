@@ -6,11 +6,12 @@ var myEditor = new MTE(elem, {
 
 | Option | Usage | Example |
 | ------ | ----- | ------- |
-| `tabSize` | Used to determine the tab size when user presses the **Tab** key. | `tabSize: '\t'`
+| `tabSize` | Used to determine the tab size when user presses the **Tab** key. | `tabSize: '\t'` |
 | `toolbar` | If `false`, then the toolbar will not be inserted, but the basic functions such as automatic tabulation and auto-close feature will still work. | `toolbar: true` |
 | `shortcut` | Used to enable the default text editor shortcut such as `Ctrl + B`. | `shortcut: true` |
 | `toolbarClass` | Used to determine the HTML class of the toolbar. | `toolbarClass: 'editor-toolbar clearfix'` |
 | `toolbarPosition` | Set as `"before"` to place the toolbar before textarea element, or `"after"` to place the toolbar after textarea element. | `toolbarPosition: "before"` |
+| `iconClassPrefix` | Class prefixes for the toolbar buttons | `fa fa-` |
 | `buttons` | Some options to determine the button labels in toolbars and modals. | `buttons: { ok: 'Oke', cancel: 'Cancel' }` |
 | `prompt` | Some options to determine the labels and default value in modal. | `prompt: { link_title: 'link text' }` |
 | `placeholder` | Some options to determine the placeholder in text results. | `placeholder: { list_ol_text: 'Ordered List' }` |
@@ -31,6 +32,8 @@ var myEditor = new MTE(elem, {
         yes: 'Yes',
         no: 'No',
         cancel: 'Cancel',
+        open: 'Open',
+        close: 'Close',
         bold: 'Bold',
         italic: 'Italic',
         code: 'Code',
