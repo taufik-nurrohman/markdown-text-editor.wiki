@@ -43,6 +43,37 @@ myEditor.button('test', {
 });
 ```
 
+### Very Custom
+
+``` .javascript
+myEditor.button('test', {
+    title: 'Such Test Modal Custom Very',
+    click: function(e, base) {
+        base.modal('very', function(overlay, modal) {
+            var btn = document.createElement('button');
+                btn.innerHTML = 'Save';
+                btn.onclick = function() {
+                    alert('Saved!');
+                    base.close(true);
+                    return false;
+                };
+            modal.children[0].innerHTML = 'Test Title'; // Header
+            modal.children[1].innerHTML = 'Test content.'; // Content
+            modal.children[2].appendChild(btn); // Footer
+        });
+    }
+});
+```
+
+#### CSS Selector
+
+``` .css
+.custom-modal-very {}
+.custom-modal-very-header {}
+.custom-modal-very-content {}
+.custom-modal-very-action {}
+```
+
 ### Close the Modal
 
 ``` .javascript
