@@ -28,8 +28,24 @@ myEditor.button('strikethrough', {
 The code above will produce this HTML element:
 
 ``` .html
-<a href="#strikethrough" title="Strike">
+<a class="editor-toolbar-button editor-toolbar-button-strikethrough" href="#strikethrough" title="Strike" tabindex="-1">
     <i class="fa fa-strikethrough"></i>
+</a>
+```
+
+What about custom classes?
+
+#### Before:
+
+``` .javascript
+myEditor.button('test foo bar baz', {});
+```
+
+#### After:
+
+``` .html
+<a class="editor-toolbar-button editor-toolbar-button-test foo bar baz" href="#test:foo-bar-baz">
+    <i class="fa fa-test foo bar baz"></i>
 </a>
 ```
 
