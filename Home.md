@@ -1,1 +1,1 @@
-Welcome to the markdown-text-editor wiki!
+Welcome to the **Markdown Text Editor** wiki!
