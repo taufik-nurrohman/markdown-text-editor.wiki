@@ -73,7 +73,7 @@ Using Text Instead of Icons
 
 Use the `text` option to replace the icon with your own text. You can also pass the button hash to `%s` variable inside the text:
 
-~~~
+~~~ .javascript
 myEditor.button('wow', {
     title: 'WOW!',
     text: '<i class="fa fa-%s"></i> Such Button',
