@@ -3,7 +3,7 @@ Creating a Toolbar Button
 
 Custom buttons can be created through the `reference.button()` method:
 
-``` .javascript
+~~~ .javascript
 var myEditor = new MTE(elem, { ... });
 
 myEditor.button('test', {
@@ -12,42 +12,42 @@ myEditor.button('test', {
         alert('OK!');
     }
 });
-```
+~~~
 
 For example, you want to add a **Strike** button in the editor toolbar:
 
-``` .javascript
+~~~ .javascript
 myEditor.button('strikethrough', {
     title: 'Strike',
     click: function(e, base) {
         base.grip.wrap('~~', '~~');
     }
 });
-```
+~~~
 
 The code above will produce this HTML element:
 
-``` .html
+~~~ .html
 <a class="editor-toolbar-button editor-toolbar-button-strikethrough" href="#strikethrough" title="Strike" tabindex="-1">
     <i class="fa fa-strikethrough"></i>
 </a>
-```
+~~~
 
 What about custom classes?
 
 #### Before:
 
-``` .javascript
+~~~ .javascript
 myEditor.button('test foo bar baz', {});
-```
+~~~
 
 #### After:
 
-``` .html
+~~~ .html
 <a class="editor-toolbar-button editor-toolbar-button-test foo bar baz" href="#test:foo-bar-baz">
     <i class="fa fa-test foo bar baz"></i>
 </a>
-```
+~~~
 
 > **Note:** That `wrap()` method comes from the [library](https://github.com/tovic/simple-text-editor-library/wiki/Methods#wrap-selected-text-with-something "Simple Text Editor Library – Methods – Wrap Selected Text with Something"). You can use all functions that available in the library through `myEditor.grip.methodName()`
 >
@@ -58,7 +58,7 @@ Button Position
 
 Arrange your custom button position to another buttons by defining its `position`:
 
-``` .javascript
+~~~ .javascript
 myEditor.button('test', {
     title: 'Test Button',
     position: 4,
@@ -66,4 +66,19 @@ myEditor.button('test', {
         alert('OK!');
     }
 });
-```
+~~~
+
+Using Text Instead of Icons
+---------------------------
+
+Use the `text` option to replace the icon with your own text. You can also pass the button hash to `%s` variable inside the text:
+
+~~~
+myEditor.button('wow', {
+    title: 'WOW!',
+    text: '<i class="fa fa-%s"></i> Such Button',
+    click: function(e, base) {
+        base.alert('Very button.');
+    }
+});
+~~~ 
