@@ -7,11 +7,17 @@ var myEditor = new MTE(elem, {
 | Option | Usage | Example |
 | ------ | ----- | ------- |
 | `tabSize` | Used to determine the tab size when user presses the **Tab** key. | `tabSize: '\t'` |
-| `toolbar` | If `false`, then the toolbar will not be inserted, but the basic functions such as automatic tabulation and auto-close feature will still work. | `toolbar: true` |
-| `shortcut` | Used to enable the default text editor shortcut such as `Ctrl + B`. | `shortcut: true` |
+| `toolbar` | If `false`, then the toolbar will not be inserted, but the basic functions such as automatic tabulation and auto-close feature will still works. | `toolbar: true` |
+| `shortcut` | Used to enable the default text editor shortcut such as `CTRL + B`. | `shortcut: true` |
 | `toolbarClass` | Used to determine the HTML class of the toolbar. | `toolbarClass: 'editor-toolbar clearfix'` |
 | `toolbarPosition` | Set as `"before"` to place the toolbar before textarea element, or `"after"` to place the toolbar after textarea element. | `toolbarPosition: "before"` |
-| `iconClassPrefix` | Class prefixes for the toolbar buttons | `fa fa-` |
+| `buttonClassPrefix` | Class prefixes for the toolbar buttons | `editor-toolbar editor-toolbar-` |
+| `iconClassPrefix` | Class prefixes for the toolbar icons | `fa fa-` |
+| `STRONG` | Optional `<strong>` pattern | `**` or `__` |
+| `EM` | Optional `<em>` pattern | `*` or `_` |
+| `UL` | Optional `<ul>` pattern | `*` or `-` or `+` |
+| `OL` | Optional `<ol>` pattern | `%d.` |
+| `HR` | Optional `<hr>` pattern | `***` or `---` or `+++` or `* * *` or &hellip; |
 | `buttons` | Some options to determine the button labels in toolbars and modals. | `buttons: { ok: 'Oke', cancel: 'Cancel' }` |
 | `prompt` | Some options to determine the labels and default value in modal. | `prompt: { link_title: 'link text' }` |
 | `placeholder` | Some options to determine the placeholder in text results. | `placeholder: { list_ol_text: 'Ordered List' }` |
@@ -26,7 +32,13 @@ var myEditor = new MTE(elem, {
     shortcut: false,
     toolbarClass: 'editor-toolbar',
     toolbarPosition: "before", // before or after `<textarea>` ?
+    buttonClassPrefix: 'editor-toolbar-button editor-toolbar-button-', // for `<a class="editor-toolbar-button editor-toolbar-button-ICON_NAME"></a>`
     iconClassPrefix: 'fa fa-', // for `<i class="fa fa-ICON_NAME"></i>`
+    STRONG: '**',
+    EM: '_',
+    UL: '* ',
+    OL: '%d.',
+    HR: '---',
     buttons: {
         ok: 'OK',
         yes: 'Yes',
@@ -48,12 +60,12 @@ var myEditor = new MTE(elem, {
         redo: 'Redo'
     },
     prompt: {
-        link_title: 'link title goes here...',
+        link_title: 'link title goes here\u2026',
         link_title_title: 'Link Title',
         link_url: 'http://',
         link_url_title: 'Link URL',
         image_url: 'http://',
-        image_url_title: 'Image URL',
+        image_url_title: 'Image URL'
     },
     placeholder: {
         heading_text: 'Heading',
