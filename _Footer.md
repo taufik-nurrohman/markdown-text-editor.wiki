@@ -1,1 +1,1 @@
-Try [**Mecha CMS**](http://mecha-cms.com). It&rsquo;s free and open source!
+Try [ **Mecha CMS**](http://mecha-cms.com). It&rsquo;s free and open source! &mdash; ![favicon](https://cloud.githubusercontent.com/assets/1669261/6322944/c62b671c-bb52-11e4-96e9-c5864a0bf81b.png)
