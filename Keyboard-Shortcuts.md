@@ -16,5 +16,5 @@ Shortcut | Description
 `Ctrl + H` | Heading
 `Ctrl + L` | Add a link
 `Ctrl + G` | Add an image
-`Alt + Q` | Single curly quote
-`Alt + Shift + Q` | Double curly quote
+`Shift + Q` | Double curly quote (works only when you select something)
+`Shift + Alt + Q` | Single curly quote (works only when you select something)
