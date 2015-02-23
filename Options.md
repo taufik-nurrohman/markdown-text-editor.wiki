@@ -19,8 +19,8 @@ var myEditor = new MTE(elem, {
 | `OL` | Optional `<ol>` pattern | `%d.` |
 | `HR` | Optional `<hr>` pattern | `***` or `---` or `+++` or `* * *` or &hellip; |
 | `buttons` | Some options to determine the button labels in toolbars and modals. | `buttons: { ok: 'Oke', cancel: 'Cancel' }` |
-| `prompt` | Some options to determine the labels and default value in modal. | `prompt: { link_title: 'link text' }` |
-| `placeholder` | Some options to determine the placeholder in text results. | `placeholder: { list_ol_text: 'Ordered List' }` |
+| `prompts` | Some options to determine the labels and default value in modal. | `prompt: { link_title: 'link text' }` |
+| `placeholders` | Some options to determine the placeholder in text results. | `placeholder: { list_ol_text: 'Ordered List' }` |
 | `keydown` | Custom function that will be triggered on every `keydown` event in textarea. | |
 | `click` | Custom function that will be triggered on every `click` event on toolbar buttons. | |
 | `ready` | Custom function that will be triggered on plugin first initiation. | |
@@ -59,7 +59,7 @@ var myEditor = new MTE(elem, {
         undo: 'Undo',
         redo: 'Redo'
     },
-    prompt: {
+    prompts: {
         link_title: 'link title goes here\u2026',
         link_title_title: 'Link Title',
         link_url: 'http://',
@@ -67,7 +67,7 @@ var myEditor = new MTE(elem, {
         image_url: 'http://',
         image_url_title: 'Image URL'
     },
-    placeholder: {
+    placeholders: {
         heading_text: 'Heading',
         link_text: 'link text',
         list_ul_text: 'List Item',
