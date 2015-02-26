@@ -87,7 +87,7 @@ myEditor.button('wow', {
     title: 'WOW!',
     text: '<i class="fa fa-%s"></i> Such Button',
     click: function(e, base) {
-        base.alert('Very button.');
+        base.alert('Much', 'Very button.');
     }
 });
 ~~~ 
