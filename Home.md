@@ -9,7 +9,7 @@ Toggle&ndash;able Button
 Custom Dialog
 -------------
 
-![markdown-text-editor-link-and-image](https://cloud.githubusercontent.com/assets/1669261/6375996/74979568-bd4d-11e4-8ad3-7138bc783117.gif)
+![markdown-text-editor-link-and-image](https://cloud.githubusercontent.com/assets/1669261/6389777/b126ebdc-bdd9-11e4-811e-0465b65fe8d4.gif)
 
 Toggle&ndash;able Heading
 -------------------------
