@@ -51,12 +51,12 @@ myEditor.button('test foo bar baz', {});
 
 > **Note:** That `wrap()` method comes from the [library](https://github.com/tovic/simple-text-editor-library/wiki/Methods#wrap-selected-text-with-something "Simple Text Editor Library – Methods – Wrap Selected Text with Something"). You can use all functions that available in the library through `myEditor.grip.methodName()`
 >
-> There is also a new method called `toggle()` that has been added. This method created to make the `wrap()` method become toggle-able.
+> There is also a new method called `toggle()` that has been added. This method created to make the `wrap()` method becomes toggle&ndash;able.
 
 Button Position
 ---------------
 
-Arrange your custom button position to another buttons by defining its `position`:
+Arrange your button position to another buttons by defining its `position`:
 
 ~~~ .javascript
 myEditor.button('test', {
@@ -68,10 +68,19 @@ myEditor.button('test', {
 });
 ~~~
 
+**TIP:** Use negative number to arrange the button position from the back:
+
+~~~ .javascript
+// same as `position: 2` from the back
+myEditor.button('test', {
+    position: -2
+});
+~~~
+
 Using Text Instead of Icons
 ---------------------------
 
-Use the `text` option to replace the icon with your own text. You can also pass the button hash to `%s` variable inside the text:
+Use the `text` option to replace the icon with your own text. You can also pass the base button hash to `%s` variable inside the text:
 
 ~~~ .javascript
 myEditor.button('wow', {
