@@ -16,5 +16,72 @@ Shortcut | Description
 `Ctrl + H` | Heading
 `Ctrl + L` | Add a link
 `Ctrl + G` | Add an image
-`Shift + Q` | Double curly quote (works only when you select something)
-`Shift + Alt + Q` | Single curly quote (works only when you select something)
+`Alt` | In some circumstances, pressing the `Alt` key will activate the hidden typographic features inside this plugin.
+`Alt + ←` | Creates a left arrow
+`Alt + →` | Creates a right arrow
+`Alt + ↑` | Creates an up arrow
+`Alt + ↓` | Creates a down arrow
+`Alt + Enter` | Creates a carriage return arrow
+
+### Alt
+
+The left column shows the character combinations that would turned into multi&ndash;byte characters as showed on the right column when you press the `Alt` key. This applies when these characters are present before the caret or inside the text selection.
+
+Before | After
+------ | -----
+`'` | ’
+`"` | ”
+`--` | –
+`---` | —
+`...` | …
+`|` | ¦
+`(c)` | ©
+`(C)` | ©
+`(p)` | ℗
+`(P)` | ℗
+`(sm)` | ℠
+`(SM)` | ℠
+`<space>sm` | ℠
+`<space>SM` | ℠
+`(tm)` | ™
+`(TM)` | ™
+`<space>tm` | ™
+`<space>TM` | ™
+`(r)` | ®
+`(R)` | ®
+`-+` | ±
+`+-` | ±
+`/` | ÷
+`^` | °
+`<` | ‹
+`>` | ›
+`<<` | «
+`>>` | »
+`<=` | ≤
+`>=` | ≥
+`!=` | ≠
+
+### Special Cases
+
+`∣` = caret.
+
+Before | After
+------ | -----
+`'∣'` | `‘∣’`
+`"∣"` | `“∣”`
+`'Lorem ipsum dolor sit amet.∣'` | `‘Lorem ipsum dolor sit amet.∣’`
+`"Lorem ipsum dolor sit amet.∣"` | `“Lorem ipsum dolor sit amet.∣”`
+`<∣>` | `‹∣›`
+`<<∣>>` | `«∣»`
+`<Lorem ipsum dolor sit amet.∣>` | `‹Lorem ipsum dolor sit amet.∣›`
+`<<Lorem ipsum dolor sit amet.∣>>` | `«Lorem ipsum dolor sit amet.∣»`
+`(c∣)` | `©∣`
+`(C∣)` | `©∣`
+`(p∣)` | `℗∣`
+`(P∣)` | `℗∣`
+`(sm∣)` | `℠∣`
+`(SM∣)` | `℠∣`
+`(tm∣)` | `™∣`
+`(TM∣)` | `™∣`
+`(r∣)` | `®∣`
+`(R∣)` | `®∣`
