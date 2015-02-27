@@ -25,7 +25,7 @@ Shortcut | Description
 
 ### Alt
 
-The left column shows the character combinations that would turned into multi&ndash;byte characters as showed on the right column when you press the `Alt` key. This applies when these characters are present before the caret or inside the text selection.
+The left column shows the character combinations that would be turned into multi&ndash;byte characters as showed on the right column when you press the `Alt` key. This applies when these characters are present before the caret or inside the text selection.
 
 Before | After
 ------ | -----
@@ -61,7 +61,7 @@ Before | After
 `>=` | ≥
 `!=` | ≠
 
-### Special Cases
+#### Special Cases
 
 `∣` = caret.
 
