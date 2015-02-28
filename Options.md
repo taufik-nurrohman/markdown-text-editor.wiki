@@ -23,14 +23,14 @@ var myEditor = new MTE(elem, {
 | `buttons` | Some options to determine the button labels in toolbars and modals. | `buttons: { ok: 'Oke', cancel: 'Cancel' }` |
 | `prompts` | Some options to determine the labels and default value in modal. | `prompt: { link_title: 'link text' }` |
 | `placeholders` | Some options to determine the placeholder in text results. | `placeholder: { list_ol_text: 'Ordered List' }` |
-| `keydown` | Custom function that will be triggered on every `keydown` event in textarea. | |
+| `keydown` | Custom function that will be triggered on every `keydown` event in `<textarea>`. | |
 | `click` | Custom function that will be triggered on every `click` event on toolbar buttons. | |
 | `ready` | Custom function that will be triggered on plugin first initiation. | |
-| `copy` | | |
-| `cut` | | |
-| `paste` | | |
+| `copy` | Custom function that will be triggered after user copied something inside the `<textarea>` | |
+| `cut` | Custom function that will be triggered after user cut something inside the `<textarea>` | |
+| `paste` | Custom function that will be triggered after user pasted something to the `<textarea>` | |
 
-``` .javascript
+~~~ .javascript
 var myEditor = new MTE(elem, {
     tabSize: '    ',
     toolbar: true,
@@ -80,4 +80,4 @@ var myEditor = new MTE(elem, {
     cut: function() {},
     paste: function() {}
 });
-```
+~~~
