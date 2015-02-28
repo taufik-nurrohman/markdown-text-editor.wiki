@@ -9,36 +9,34 @@ var myEditor = new MTE(elem, {
 | `tabSize` | Used to determine the tab size when user presses the **Tab** key. | `tabSize: '\t'` |
 | `toolbar` | If `false`, then the toolbar will not be inserted, but the basic functions such as automatic tabulation and auto-close feature will still works. | `toolbar: true` |
 | `shortcut` | Used to enable the default text editor shortcut such as `CTRL + B`. | `shortcut: true` |
-| `toolbarClass` | Used to determine the HTML class of the toolbar. | `toolbarClass: 'editor-toolbar clearfix'` |
+| `toolbarClass` | Used to determine the HTML classes of the toolbar. | `toolbarClass: 'editor-toolbar clearfix'` |
 | `toolbarPosition` | Set as `"before"` to place the toolbar before textarea element, or `"after"` to place the toolbar after textarea element. | `toolbarPosition: "before"` |
-| `buttonClassPrefix` | Class prefixes for the toolbar buttons | `editor-toolbar editor-toolbar-` |
-| `iconClassPrefix` | Class prefixes for the toolbar icons | `fa fa-` |
+| `toolbarIconClass` | Used to determine the HTML classes of the toolbar icon in buttons. | `fa fa-%s` |
+| `toolbarButtonClass` | Used to determine the HTML classes of the toolbar buttons. | `editor-toolbar-button editor-toolbar-button-%s` |
+| `toolbarSeparatorClass` | Used to determine the HTML classes of the toolbar separators. | `editor-toolbar-separator` |
 | `STRONG` | Optional `<strong>` pattern | `**` or `__` |
 | `EM` | Optional `<em>` pattern | `*` or `_` |
 | `UL` | Optional `<ul>` pattern | `*` or `-` or `+` |
 | `OL` | Optional `<ol>` pattern | `%d.` |
 | `HR` | Optional `<hr>` pattern | `***` or `---` or `+++` or `* * *` or &hellip; |
+| `PRE` | Optional `<pre><code/></pre>` pattern | `\s{4}` or `~~~\n%s\n~~~`
 | `buttons` | Some options to determine the button labels in toolbars and modals. | `buttons: { ok: 'Oke', cancel: 'Cancel' }` |
 | `prompts` | Some options to determine the labels and default value in modal. | `prompt: { link_title: 'link text' }` |
 | `placeholders` | Some options to determine the placeholder in text results. | `placeholder: { list_ol_text: 'Ordered List' }` |
 | `keydown` | Custom function that will be triggered on every `keydown` event in textarea. | |
 | `click` | Custom function that will be triggered on every `click` event on toolbar buttons. | |
 | `ready` | Custom function that will be triggered on plugin first initiation. | |
+| `copy` | | |
+| `cut` | | |
+| `paste` | | |
 
 ``` .javascript
 var myEditor = new MTE(elem, {
     tabSize: '    ',
     toolbar: true,
     shortcut: false,
-    toolbarClass: 'editor-toolbar',
-    toolbarPosition: "before", // before or after `<textarea>` ?
-    buttonClassPrefix: 'editor-toolbar-button editor-toolbar-button-', // for `<a class="editor-toolbar-button editor-toolbar-button-ICON_NAME"></a>`
-    iconClassPrefix: 'fa fa-', // for `<i class="fa fa-ICON_NAME"></i>`
-    STRONG: '**',
-    EM: '_',
-    UL: '* ',
-    OL: '%d.',
-    HR: '---',
+    ...
+    ...
     buttons: {
         ok: 'OK',
         yes: 'Yes',
@@ -68,6 +66,7 @@ var myEditor = new MTE(elem, {
         image_url_title: 'Image URL'
     },
     placeholders: {
+        text: 'text goes here\u2026',
         heading_text: 'Heading',
         link_text: 'link text',
         list_ul_text: 'List Item',
@@ -76,6 +75,9 @@ var myEditor = new MTE(elem, {
     },
     keydown: function() {},
     click: function() {},
-    ready: function() {}
+    ready: function() {},
+    copy: function() {},
+    cut: function() {},
+    paste: function() {}
 });
 ```
