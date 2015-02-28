@@ -1,6 +1,9 @@
+![custom-modal](https://cloud.githubusercontent.com/assets/1669261/6425901/f0b73f38-bf71-11e4-8c33-1930d74d489a.png)
+
 ### Alert
 
 ~~~ .javascript
+// base.alert(title, message, callback, offset);
 myEditor.button('test', {
     title: 'Test Alert',
     click: function(e, base) {
@@ -14,6 +17,7 @@ myEditor.button('test', {
 ### Confirm
 
 ~~~ .javascript
+// base.confirm(title, message, {OK: callback, CANCEL: callback}, offset);
 myEditor.button('test', {
     title: 'Test Confirm',
     click: function(e, base) {
@@ -32,7 +36,7 @@ myEditor.button('test', {
 ### Prompt
 
 ~~~ .javascript
-// base.prompt(promptTitle, defaultValue, isRequired, callback);
+// base.prompt(title, default_value, is_required, callback, offset);
 myEditor.button('test', {
     title: 'Test Prompt',
     click: function(e, base) {
@@ -46,6 +50,7 @@ myEditor.button('test', {
 ### Very Custom
 
 ~~~ .javascript
+// base.modal(kind, function(overlay, modal) { ... }, offset);
 myEditor.button('test', {
     title: 'Such Test Modal Custom Very',
     click: function(e, base) {
@@ -89,4 +94,13 @@ myEditor.button('test', {
 // `true` = restore the selection after close.
 // `false` / `undefined` = do nothing.
 base.close(true);
+~~~
+
+### Custom Offset
+
+~~~ .javascript
+base.alert('Wow', 'wow.', function() { ... }, {
+    top: 40,
+    left: 80
+});
 ~~~
