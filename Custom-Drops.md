@@ -1,3 +1,5 @@
+![custom-drop](https://cloud.githubusercontent.com/assets/1669261/6425899/ef50d884-bf71-11e4-97bd-e547dd713081.png)
+
 Add a tiny dropdown menu that appears below the clicked button with `myEditor.drop()` method.
 
 ~~~ .javascript
