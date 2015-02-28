@@ -1,21 +1,21 @@
 ### Ready
 
-``` .javascript
+~~~ .javascript
 var myEditor = new MTE(elem, {
     ...
     ...
     ready: function(editor) {
         elem.style.display = "block";
-        // editor.alert('Loaded!');
+        // editor.alert('Loaded', 'Loaded!');
     }
 });
-```
+~~~
 
 ### Keydown
 
-`e` refer to the keyboard event and `editor` refer to `myEditor` results:
+`e` refers to the event and `editor` refers to `myEditor` results:
 
-``` .javascript
+~~~ .javascript
 var myEditor = new MTE(elem, {
     ...
     ...
@@ -25,11 +25,13 @@ var myEditor = new MTE(elem, {
         // editor.alert('OK!');
     }
 });
-```
+~~~
 
 ### Click
 
-``` .javascript
+`key` refers to the clicked button `#hash`.
+
+~~~ .javascript
 var myEditor = new MTE(elem, {
     ...
     ...
@@ -38,4 +40,42 @@ var myEditor = new MTE(elem, {
         // editor.grip.updateHistory();
     }
 });
-```
+~~~
+
+### Cut
+
+`selection` refers to the current `myEditor.grip.selection()` data.
+
+~~~ .javascript
+var myEditor = new MTE(elem, {
+    ...
+    ...
+    cut: function(selection) {
+        console.log(selection);
+    }
+});
+~~~
+
+### Copy
+
+~~~ .javascript
+var myEditor = new MTE(elem, {
+    ...
+    ...
+    copy: function(selection) {
+        console.log(selection);
+    }
+});
+~~~
+
+### Paste
+
+~~~ .javascript
+var myEditor = new MTE(elem, {
+    ...
+    ...
+    paste: function(selection) {
+        console.log(selection);
+    }
+});
+~~~
