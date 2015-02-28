@@ -90,4 +90,76 @@ myEditor.button('wow', {
         base.alert('Much', 'Very button.');
     }
 });
-~~~ 
+~~~
+
+Remove Some Default Buttons
+---------------------------
+
+Set the toolbar button title you want to hide as `false`:
+
+~~~ .javascript
+// Hide `Undo` and `Redo` button(s)
+var myEditor = new MTE(elem, {
+    buttons: {
+        undo: false,
+        redo: false
+    }
+});
+~~~
+
+Fake Click Events
+-----------------
+
+Triggering toolbar buttons without `onclick` event can be done after plugin initiation. Before plugin initiation, all of your button fields only contains button titles like these:
+
+~~~ .javascript
+{
+    tabSize: '    ',
+    ...
+    ...
+    buttons: {
+        bold: 'Bold',
+        italic: 'Italic',
+        underline: 'Underline',
+        ...
+        ...
+    }
+}
+~~~
+
+But, after initiation, all of your button fields value will be replaced by the attached data that you created via `myEditor.button('BUTTON_NAME')` like these:
+
+~~~ .javascript
+{
+    tabSize: '    ',
+    ...
+    ...
+    buttons: {
+        bold: {
+            title: 'Bold',
+            click: function() { ... }
+        },
+        italic: {
+            title: 'Italic',
+            click: function() { ... }
+        },
+        underline: {
+            title: 'Underline',
+            click: function() { ... }
+        },
+        ...
+        ...
+    }
+}
+~~~
+
+&hellip; which you can access the click function through `myEditor.grip.config.buttons.BUTTON_NAME.click()`. For example:
+
+~~~ .html
+<script>
+var wow = new MTE(document.querySelector('textarea'));
+</script>
+
+<!-- you can now access the button `click` event via `wow.grip.config.buttons.SUCH.click()` -->
+<button onclick="wow.grip.config.buttons.link.click();">Insert Link</button>
+~~~
