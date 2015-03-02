@@ -1,23 +1,20 @@
 **Recommended external plugin:**
- - http://softwaremaniacs.org/playground/showdown-highlight
- - https://github.com/tanakahisateru/js-markdown-extra
 
-``` .javascript
+ - https://github.com/tanakahisateru/js-markdown-extra :+1:
+ - http://softwaremaniacs.org/playground/showdown-highlight
+
+~~~ .javascript
 (function() {
 
     var textarea = document.querySelector('#editor-area'),
         preview = document.querySelector('#editor-preview');
 
     var myEditor = new MTE(textarea, {
-        keydown: updatePreview,
-        click: updatePreview,
-        ready: updatePreview
+        update: function() {
+            var toHTML = Markdown(textarea.value);
+            preview.innerHTML = toHTML.replace(/<table>/gi, '<table border="1">');
+        }
     });
 
-    function updatePreview() {
-        var toHTML = Markdown(textarea.value);
-        preview.innerHTML = toHTML.replace(/<table>/gi, '<table border="1">');
-    }
-
 })();
-```
+~~~
