@@ -61,6 +61,7 @@ Before | After
 `<=` | ≤
 `>=` | ≥
 `!=` | ≠
+`.` | ·
 
 #### Special Cases
 
