@@ -20,7 +20,7 @@ myEditor.button('caret-down', {
 Which will produce a toolbar button that will show this HTML markup once clicked:
 
 ~~~ .html
-<div class="custom-drop custom-wow-drop">
+<div class="custom-drop custom-drop-wow">
   <b>Hello!</b>
 </div>
 ~~~
