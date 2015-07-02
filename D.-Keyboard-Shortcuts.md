@@ -1,3 +1,5 @@
+### Built–In
+
 Shortcut | Description
 -------- | -----------
 `Tab` | Indent
@@ -87,3 +89,12 @@ Before | After
 `(TM∣)` | `™∣`
 `(r∣)` | `®∣`
 `(R∣)` | `®∣`
+
+### Creating Your Own Shortcut
+
+~~~ .javascript
+// `ctrl`, `shift`, `alt`, `tab`, <keycode>
+myEditor.shortcut('CTRL+13', function() {
+    alert('`CTRL + Enter` was pressed!');
+});
+~~~
