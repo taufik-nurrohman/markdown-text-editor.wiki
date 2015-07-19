@@ -50,11 +50,11 @@ myEditor.button('test', {
 ### Very Custom
 
 ~~~ .javascript
-// base.modal(kind, function(overlay, modal) { ... }, offset);
+// base.modal(kind, function(overlay, modal, header, content, footer) { ... }, offset);
 myEditor.button('test', {
     title: 'Such Test Modal Custom Very',
     click: function(e, base) {
-        base.modal('very', function(overlay, modal) {
+        base.modal('very', function(overlay, modal, header, content, footer) {
             var btn = document.createElement('button');
                 btn.innerHTML = 'WOW';
                 btn.onclick = function() {
@@ -62,9 +62,9 @@ myEditor.button('test', {
                     base.close(true);
                     return false;
                 };
-            modal.children[0].innerHTML = 'WOW'; // Header
-            modal.children[1].innerHTML = 'Wow.'; // Content
-            modal.children[2].appendChild(btn); // Footer
+            header.innerHTML = 'WOW'; // Header
+            content.innerHTML = 'Wow.'; // Content
+            footer.appendChild(btn); // Footer
         });
     }
 });
