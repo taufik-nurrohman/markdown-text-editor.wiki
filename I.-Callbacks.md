@@ -79,3 +79,7 @@ var myEditor = new MTE(elem, {
     }
 });
 ~~~
+
+### Update
+
+Will be fired on every `<textarea>` content update.
