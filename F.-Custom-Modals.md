@@ -77,14 +77,14 @@ myEditor.button('test', {
 .custom-modal {}
 .custom-modal-header {}
 .custom-modal-content {}
-.custom-modal-action {}
+.custom-modal-footer {}
 .custom-modal-overlay {}
 
 /* Custom */
 .custom-modal-very {}
 .custom-modal-very-header {}
 .custom-modal-very-content {}
-.custom-modal-very-action {}
+.custom-modal-very-footer {}
 .custom-modal-very-overlay {}
 ~~~
 
