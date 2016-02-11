@@ -1,8 +1,8 @@
-``` .javascript
+~~~ .javascript
 var myEditor = new MTE(elem, {
     // Options goes here...
 });
-```
+~~~
 
 | Option | Usage | Example |
 | ------ | ----- | ------- |
@@ -29,6 +29,7 @@ var myEditor = new MTE(elem, {
 | `copy` | Custom function that will be triggered after user copied something inside the `<textarea>` | |
 | `cut` | Custom function that will be triggered after user cut something inside the `<textarea>` | |
 | `paste` | Custom function that will be triggered after user pasted something to the `<textarea>` | |
+| etc. | etc. | etc. |
 
 ~~~ .javascript
 var myEditor = new MTE(elem, {
@@ -37,13 +38,15 @@ var myEditor = new MTE(elem, {
     shortcut: false,
     ...
     ...
-    buttons: {
+    actions: {
         ok: 'OK',
+        cancel: 'Cancel',
         yes: 'Yes',
         no: 'No',
-        cancel: 'Cancel',
         open: 'Open',
-        close: 'Close',
+        close: 'Close'
+    },
+    buttons: {
         bold: 'Bold',
         italic: 'Italic',
         code: 'Code',
@@ -62,6 +65,8 @@ var myEditor = new MTE(elem, {
         link_title_title: 'Link Title',
         link_url: 'http://',
         link_url_title: 'Link URL',
+        image_title: 'image title goes here\u2026',
+        image_title_title: 'Image Title'
         image_url: 'http://',
         image_url_title: 'Image URL'
     },
