@@ -6,7 +6,6 @@ Shortcut | Description
 `Shift + Tab` | Outdent from lists, tabs and blockquotes
 `Ctrl + Z` | Undo
 `Ctrl + Y` | Redo
-`Ctrl + R` | Redo
 
 The key combinations below is available only if you specify the `shortcut` option as `true`:
 
@@ -18,7 +17,8 @@ Shortcut | Description
 `Ctrl + H` | Heading
 `Ctrl + L` | Add a link
 `Ctrl + G` | Add an image
-`Alt` | In some circumstances, pressing the `Alt` key will activate the hidden typographic features inside this plugin.
+`Ctrl + R` | Insert horizontal rule
+`Alt` | In some circumstances, pressing the `Alt` key will activate the hidden typographic features in this plugin.
 `Alt + ←` | Creates a left arrow
 `Alt + →` | Creates a right arrow
 `Alt + ↑` | Creates an up arrow
@@ -51,6 +51,7 @@ Before | After
 `<space>TM` | ™
 `(r)` | ®
 `(R)` | ®
+`No.` | `№`
 `-+` | ±
 `+-` | ±
 `x` | ×
@@ -93,8 +94,8 @@ Before | After
 ### Creating Your Own Shortcut
 
 ~~~ .javascript
-// `ctrl`, `shift`, `alt`, `tab`, <keycode>
-myEditor.shortcut('CTRL+13', function() {
-    alert('`CTRL + Enter` was pressed!');
+// `ctrl`, `shift`, `alt`, `tab` `<key>`
+myEditor.shortcut('ctrl+f', function() {
+    alert('`CTRL + F` was pressed!');
 });
 ~~~
