@@ -7,28 +7,33 @@ Plugin Requirements
 Basic Usage
 -----------
 
-Place the icon fonts and the CSS file in the head of your page:
+Put icon fonts and CSS files in the `<head>`:
 
 ~~~ .html
 <link href="css/font-awesome.css" rel="stylesheet">
 <link href="css/style.css" rel="stylesheet">
 ~~~
 
-Create a `<textarea>` element in the body of your page:
+Create a `<textarea>` element in the body:
 
 ~~~ .html
 <textarea></textarea>
 ~~~
 
-Place the library and the editor plugin after the `<textarea>` element then execute the plugin:
+Put editor and **MTE** plugin after the `<textarea>` element then execute the plugin:
 
 ~~~ .html
-<script src="js/library.js"></script>
-<script src="js/mte.js"></script>
+<script src="js/editor.min.js"></script>
+<script src="js/mte.min.js"></script>
 <script>
 var myEditor = new MTE(document.getElementsByTagName('textarea')[0]);
 </script>
 ~~~
+
+Options
+-------
+
+Read more on the [Wiki Pages](https://github.com/tovic/markdown-text-editor/wiki)
 
 Playground
 ----------
