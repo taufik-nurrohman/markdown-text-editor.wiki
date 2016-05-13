@@ -94,7 +94,7 @@ Before | After
 ### Creating Your Own Shortcut
 
 ~~~ .javascript
-// `ctrl`, `shift`, `alt`, `tab` `<key>`
+// `ctrl`, `shift`, `alt`, `tab`, `<key>`
 myEditor.shortcut('ctrl+f', function() {
     alert('`CTRL + F` was pressed!');
 });
